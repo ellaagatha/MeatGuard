@@ -1,0 +1,20 @@
+# Python cache & environment
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
+
+# Dataset
+data/train/
+data/valid/
+data/*.csv
+
+# Model files & artifacts (already loaded via gdown)
+models/
+*.h5
+*.keras
+*.joblib
+notebooks/home_credit_artifacts/
